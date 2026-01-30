@@ -79,32 +79,48 @@
 // result = num1 > num2 ? num1 * 2 : num1 + num2;
 // console.log(result);
 
-
 // ternary shorthand
 // const num1 = 50;
 // const num2 = 60;
 // console.log(num1 > num2 ? num1 * 2: num1 + num2);
 
-
-
 // Ticket fare Calculator 06
-const ticket = 800;
-const children = false;
-const isStudent = false;
-const seniorCitizen = 40;
-if(children){
-    console.log('Free');
-}
-else if(isStudent){
-    const discount = ticket * 50 / 100;
-    const payAmount = ticket - discount;
-    console.log('Pay only :', payAmount, 'BDT');
-}
-else if(seniorCitizen >= 60){
-    const discount = ticket * 15 / 100;
-    const payAmount = ticket - discount;
-    console.log('Pay only :', payAmount, 'BDT');
-}
-else{
-    console.log('Pay Regular Price :', ticket, 'BDT')
-}
+// const ticket = 800;
+// const children = false;
+// const isStudent = false;
+// const seniorCitizen = 40;
+// if(children){
+//     console.log('Free');
+// }
+// else if(isStudent){
+//     const discount = ticket * 50 / 100;
+//     const payAmount = ticket - discount;
+//     console.log('Pay only :', payAmount, 'BDT');
+// }
+// else if(seniorCitizen >= 60){
+//     const discount = ticket * 15 / 100;
+//     const payAmount = ticket - discount;
+//     console.log('Pay only :', payAmount, 'BDT');
+// }
+// else{
+//     console.log('Pay Regular Price :', ticket, 'BDT')
+// }
+
+// another if else
+
+// const cashback = 0;
+// const buy = 400;
+// console.log(buy >= 3000? cashback + 500 : cashback);
+
+// const age = 10;
+// console.log(age >= 15 ? "teenager" : "child");
+
+
+// const isLogin = true;
+// console.log(isLogin ? 'Welcome Back': 'Please Login');
+
+// const tankful = true;
+// console.log(tankful ? 'Ready For a long drive': 'Fil The tank');
+
+const expensive = true;
+console.log(!expensive? null: 'stay home');
